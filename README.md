@@ -39,6 +39,14 @@ Click "Enable"
 
 # flutter pub get
 
+# mkdir
+
+# touch
+
+# import and const WelcomePage(),
+
+# user?.email ?? 'No user logged in'
+
 
 This project is a starting point for a Flutter application.
 
