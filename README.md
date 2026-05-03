@@ -47,6 +47,12 @@ Click "Enable"
 
 # user?.email ?? 'No user logged in'
 
+# bool isLogin = true;
+# final emailController = TextEditingController();
+# final passwordController = TextEditingController();
+# String? errorMessage;
+# bool isLoading = false;
+
 
 This project is a starting point for a Flutter application.
 
